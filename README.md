@@ -39,4 +39,4 @@ The hidden-legend panel receives valid Prometheus frames, but the panel body is 
 
 ## Related Issue
 
-Pending.
+https://github.com/grafana/grafana/issues/125963
